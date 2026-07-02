@@ -146,7 +146,7 @@ def format_for_social_media(
 
 # ── Summary Writer Agent ──
 summary_agent = Agent(
-    model = "gemini-2.5-flash",
+    model="gemini-2.5-flash",
     name='summary_agent',
     description=(
         "Public health communication specialist. "

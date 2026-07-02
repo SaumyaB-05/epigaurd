@@ -196,7 +196,7 @@ def calculate_doubling_time(
 # This is the root_agent that ADK looks for
 # ─────────────────────────────────────────
 root_agent = Agent(
-     model = "gemini-2.5-flash",
+     model="gemini-2.5-flash",
     name='epiguard_agent',
     description=(
         "EpiGuard - Public Health Epidemiology Multi-Agent System. "

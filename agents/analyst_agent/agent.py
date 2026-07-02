@@ -183,7 +183,7 @@ def compare_to_historical(cfr: float, r_number: float) -> dict:
 
 # ── Analyst Agent definition ──
 analyst_agent = Agent(
-     model = "gemini-2.5-flash",
+     model="gemini-2.5-flash",
     name='analyst_agent',
     description=(
         "Specialist epidemiology analyst agent. "
